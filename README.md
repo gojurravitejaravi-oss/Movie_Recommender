@@ -1,4 +1,4 @@
-%%writefile README.md
+
 # Movie Recommender - Hybrid
 - Day 1: Collaborative Filtering (Ratings + Correlation)
 - Day 2: Content-Based Filtering (Genres + Cosine Similarity)
