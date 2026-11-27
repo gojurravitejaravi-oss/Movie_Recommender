@@ -10,8 +10,8 @@ st.title("🎬 Movie Recommender ")
 
 @st.cache_data
 def load_data():
-    ratings = pd.read_csv("C:/Users/raviteja/Downloads/archive (1)/ml-100k/u.data", sep="\t", names=["user_id","movie_id","rating","timestamp"])
-    movies = pd.read_csv("C:/Users/raviteja/Downloads/archive (1)/ml-100k/u.item", sep="|", encoding="latin-1", usecols=[0,1], names=["movie_id","title"])
+    ratings = pd.read_csv("u.data", sep="\t", names=["user_id","movie_id","rating","timestamp"])
+    movies = pd.read_csv("u.item", sep="|", encoding="latin-1", usecols=[0,1], names=["movie_id","title"])
     df = pd.merge(ratings, movies, on="movie_id")
 
 
@@ -20,7 +20,7 @@ def load_data():
 
 
     cols = ["movie_id","title","release_date","video_release","imdb_url"] + [f"g{i}" for i in range(19)]
-    movies_full = pd.read_csv("C:/Users/raviteja/Downloads/archive (1)/ml-100k/u.item", sep="|", encoding="latin-1", names=cols)
+    movies_full = pd.read_csv("u.item", sep="|", encoding="latin-1", names=cols)
     genre_matrix = movies_full[[f"g{i}" for i in range(19)]]
     content_sim = cosine_similarity(genre_matrix)
     title_to_idx = {title:i for i, title in enumerate(movies_full["title"])}
