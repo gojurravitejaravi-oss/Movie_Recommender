@@ -2,7 +2,7 @@
 
 Pick a movie you liked and get recommendations, using the MovieLens 100K dataset.
 
-🔗 **Live Demo:** https://movierecommender-g3cn6x3n25enp3ker6byc5.streamlit.app/
+🔗 **Live Demo:** [Vercel](https://movie-recommender-lake-omega.vercel.app/) · [Streamlit](https://movierecommender-g3cn6x3n25enp3ker6byc5.streamlit.app/)
 
 ## ✨ Features
 - **Similar style:** gives more weight to genre and niche matches
